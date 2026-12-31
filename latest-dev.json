@@ -1,8 +1,8 @@
 {
-  "version": "3.5.1206",
-  "versionCode": 305120600,
-  "file": "Keepit-v3.5.1206.apk",
-  "sha256": "483f530a40559249f3d646770e2260eed2b13b6d415718806856762949335ee4",
+  "version": "3.5.1207",
+  "versionCode": 305120700,
+  "file": "Keepit-v3.5.1207.apk",
+  "sha256": "4d0d8911527cc86d44f8e4633223a3d51200bf307911ac051a485bd68ff75ccf",
   "keyId": "k1",
-  "sig": "cp6Q7YGW70nHBI8o/2UBWmjPyLPsgSwoffqfYUgR6l5h6HbgzCJ6h3IQyWRicyHklB0XJ4mYYpvT0tUVgFoB/g=="
+  "sig": "hK1MP4FkJYBDr0xlJxQ4GIr6u7W+70Y5q1Gu3O7knYo/rcjXkirTyash2bwLHWFWTsSdPKe+CF9xY36dCYcMXQ=="
 }
