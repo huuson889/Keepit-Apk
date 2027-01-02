@@ -1,8 +1,8 @@
 {
-  "version": "3.5.1230",
-  "versionCode": 305123000,
-  "file": "Keepit-Extension-v3.5.1230.zip",
-  "sha256": "d329286d129676d5dbbea40feb5b342e9ffabc7eb54998ef7a358d517b07b8e1",
+  "version": "3.5.1231",
+  "versionCode": 305123100,
+  "file": "Keepit-Extension-v3.5.1231.zip",
+  "sha256": "2bee068a4ca3c99cce487e162627dd02981e5ac4433a5a487247466b3219a85c",
   "keyId": "k1",
-  "sig": "5ns69c9Myj2CISC38PqEdOZ8z1KUC6+SrhJsvcLuhkxCU5BcgJqSdvuqxrgxf4YPsUYvmuveMmN9zxPgsn+dqQ=="
+  "sig": "ECxz3Vqx4ZsTgnqllld1cAb4dK28IQ1wNrb1OqUdgCsGRBq66mY5BcVaCPmaRzeRkDmuJsi+xddJtON/DsPtPQ=="
 }
